@@ -1,15 +1,13 @@
-name: Deploy PHP Bookstore to Hosting
+﻿name: Deploy Bookstore
 on:
   push:
-    branches:
-      - main
+    branches: [ main ]
 jobs:
-  deploy:
+  web-deploy:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: FTP Deploy
-        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+      - uses: SamKirkland/FTP-Deploy-Action@v4.3.5
         with:
           server: ${{ secrets.FTP_SERVER }}
           username: ${{ secrets.FTP_USERNAME }}
