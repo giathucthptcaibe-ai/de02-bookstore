@@ -47,7 +47,7 @@ if ($keyword !== '') {
 <body>
 <div class="container">
     <div class="banner">
-        <h1>A4 -Hệ Thống Quản Lý Nhà Sách (Bookstore)</h1>
+        <h1>A4 - Hệ Thống Quản Lý Nhà Sách (Bookstore)</h1>
         <p>Sinh viên: <strong>Nguyễn Gia Thức</strong> | MSSV: <strong>DH52301833</strong> | Đề 02</p>
         <span class="badge">Trạng thái Database: Kết nối dữ liệu thành công (<?= count($books) ?> đầu sách)</span>
     </div>
